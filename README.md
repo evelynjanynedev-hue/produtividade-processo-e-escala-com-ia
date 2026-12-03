@@ -262,6 +262,7 @@ src/
 ├── app/
 │   ├── page.tsx                  # painel
 │   ├── login/ cadastro/          # autenticação
+│   ├── clinicas/                 # jornada demonstrativa para clínicas de estética
 │   ├── initiatives/              # portfólio + detalhe
 │   ├── knowledge/                # segundo cérebro
 │   ├── processes/                # biblioteca de processos
@@ -281,6 +282,12 @@ src/
         ├── queries.ts            # leituras tipadas
         └── actions.ts            # server actions (mutações)
 ```
+
+## Demonstração: experiência da clínica
+
+Acesse `/clinicas` após entrar na aplicação. A tela apresenta a jornada da pessoa interessada até o agendamento e inclui um roteiro guiado para gravar uma apresentação. Os botões simulam resposta, agendamento, falta, reagendamento e comparecimento para permitir demonstrar o fluxo completo.
+
+**É uma demonstração, não uma integração de produção:** os dados são fictícios e ficam apenas no estado da tela; nenhum WhatsApp é enviado e nenhuma agenda, CRM ou dado real é acessado ou atualizado. Não insira dados de pacientes. Antes de vender a operação como integrada, implementar e validar conectores, consentimento, controle de acesso, trilha de auditoria e tratamento de falhas.
 
 ## Modelo de dados
 

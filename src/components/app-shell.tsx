@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, Boxes, BookOpen, Brain, DollarSign, FileText, LayoutDashboard, LogOut, Settings, Target, Workflow } from "lucide-react";
+import { ArrowUpRight, Boxes, BookOpen, Brain, DollarSign, FileText, HeartHandshake, LayoutDashboard, LogOut, Settings, Target, Workflow } from "lucide-react";
 
 import { logoutAction } from "@/app/actions/auth";
 import type { SessionUser } from "@/lib/auth/session";
@@ -12,6 +12,7 @@ const NAV = [
   { href: "/documentacao", label: "Documentação", icon: FileText },
   { href: "/dimensoes", label: "Dimensões", icon: Boxes },
   { href: "/marketing", label: "Marketing & Vendas", icon: DollarSign },
+  { href: "/clinicas", label: "Experiência clínica", icon: HeartHandshake },
   { href: "/processes", label: "Processos", icon: Workflow },
   { href: "/settings", label: "Agentes IA", icon: Settings },
 ];
