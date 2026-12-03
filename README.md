@@ -285,9 +285,9 @@ src/
 
 ## Demonstração: experiência da clínica
 
-Acesse `/clinicas` após entrar na aplicação. A tela apresenta a jornada da pessoa interessada até o agendamento e inclui um roteiro guiado para gravar uma apresentação. Os botões simulam resposta, agendamento, falta, reagendamento e comparecimento para permitir demonstrar o fluxo completo.
+Acesse `/clinicas` após entrar na aplicação. A tela apresenta o ecossistema da clínica de estética de ponta a ponta: conteúdo, site/busca, indicações, eventos/parcerias e mídia paga; atribuição da origem; resposta e qualificação administrativa; agendamento no calendário; avaliação por profissional habilitado; explicação de opções e decisão; pós-atendimento, satisfação, retorno e indicação. Inclui um roteiro guiado para gravar uma apresentação, indicadores ilustrativos e uma demonstração clicável do fluxo, inclusive falta, reagendamento e encerramento sem pressão.
 
-**É uma demonstração, não uma integração de produção:** os dados são fictícios e ficam apenas no estado da tela; nenhum WhatsApp é enviado e nenhuma agenda, CRM ou dado real é acessado ou atualizado. Não insira dados de pacientes. Antes de vender a operação como integrada, implementar e validar conectores, consentimento, controle de acesso, trilha de auditoria e tratamento de falhas.
+**É uma demonstração, não uma integração de produção:** os dados são fictícios e ficam apenas no estado da tela; nenhum WhatsApp é enviado e nenhuma agenda, CRM ou dado real é acessado ou atualizado. A avaliação e qualquer decisão clínica permanecem com profissionais habilitados; a IA não diagnostica nem recomenda tratamentos. Não insira dados de pacientes. Antes de vender a operação como integrada, implementar e validar conectores, consentimento, controle de acesso, trilha de auditoria e tratamento de falhas.
 
 ## Modelo de dados
 
